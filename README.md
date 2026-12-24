@@ -64,3 +64,7 @@ TAVILY_API_KEY=          # optional, for web search fact-checking
 ## Deployment
 
 This project is deployed on [Vercel](https://vercel.com). Every push to `main` triggers an automatic deployment.
+
+---
+
+Founded and maintained by [Seymur Aghayev](https://seymur.top).
